@@ -1,0 +1,6 @@
+libjigglesa/
+├── jni/
+│   ├── Android.mk
+│   ├── Application.mk
+│   └── main.cpp
+└── README.md
